@@ -12,7 +12,7 @@
 
 # 4* Expense
 
-![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/wireframes/Expense%20.png)
+![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/wireframes/Expense-page.png)
 
 # 5.1* Management - Resource
 
