@@ -7,7 +7,7 @@
 ![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/images/personae/JadeDetails.png)
 
 ## **Storyboard**
-![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/images/personae/JadeDetails.png)
+![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/images/personae/Jade-storyboard.png)
 
 
 ### Concerned By
