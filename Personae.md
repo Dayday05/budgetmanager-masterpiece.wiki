@@ -7,8 +7,8 @@
 ![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/images/personae/JadeDetails.png)
 
 ## **Storyboard**
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/My-storyboard-steven-1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/My-storyboard-steven-2.png)
+![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/images/personae/JadeDetails.png)
+
 
 ### Concerned By
 
@@ -24,8 +24,7 @@
 ![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/images/personae/PaulDetails.png)
 
 ## **Storyboard**
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/My-storyboard-steven-1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/My-storyboard-steven-2.png)
+![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/images/personae/Paul-storyboard.png)
 
 ### Concerned By
 
