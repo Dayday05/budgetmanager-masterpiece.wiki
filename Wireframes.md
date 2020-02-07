@@ -8,7 +8,7 @@
 
 # 3* Activity Report
 
-![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/wireframes/Activity%20Report.png)
+![](https://raw.githubusercontent.com/Dayday05/budgetmanager-masterpiece/master/assets/wireframes/activity-report.png)
 
 # 4* Expense
 
