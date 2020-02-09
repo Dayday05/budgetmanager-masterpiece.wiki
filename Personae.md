@@ -12,9 +12,8 @@
 
 ### Concerned By
 
-* [Content Management]()
-* [Schedule Management]()
-* [Search Management]()
+* [Activity Report features](https://github.com/Dayday05/budgetmanager-masterpiece/issues/21)
+* [Management features](https://github.com/Dayday05/budgetmanager-masterpiece/issues/23)
 
 ---
 
@@ -28,8 +27,8 @@
 
 ### Concerned By
 
-* [Content Management]()
-* [Schedule Management]()
-* [Search Management]()
+* [Activity Report features](https://github.com/Dayday05/budgetmanager-masterpiece/issues/21)
+* [Expense management features](https://github.com/Dayday05/budgetmanager-masterpiece/issues/22)
+* [Management features](https://github.com/Dayday05/budgetmanager-masterpiece/issues/23)
 
 ---
